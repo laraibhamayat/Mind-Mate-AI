@@ -1,1 +1,7 @@
 
+streamlit
+openai
+sentence-transformers
+faiss-cpu
+numpy
+
